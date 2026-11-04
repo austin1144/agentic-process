@@ -1,0 +1,13 @@
+anthropic>=0.70
+pydantic>=2.6
+numpy
+scikit-learn
+python-dotenv
+fastapi
+uvicorn
+httpx
+pytest
+# optional, better retrieval (real embeddings + cross-encoder reranker):
+# sentence-transformers
+# optional, Lab Q20 on a GPU box:
+# transformers peft trl datasets accelerate bitsandbytes

@@ -1,0 +1,12 @@
+{"q": "How much is the buyer fee?", "ref": "2.5% of hammer price, minimum EUR 150", "answer": "The buyer fee is 2.5% of the hammer price, with a minimum of EUR 150.", "human": "pass"}
+{"q": "How much is the buyer fee?", "ref": "2.5% of hammer price, minimum EUR 150", "answer": "The buyer fee is 2.5% of the hammer price.", "human": "fail"}
+{"q": "How much is the buyer fee?", "ref": "2.5% of hammer price, minimum EUR 150", "answer": "Great question! At LaneMarket we pride ourselves on transparent pricing. Our buyer fee structure has been designed with dealers in mind and is competitive across Europe. The fee is 3% of the hammer price.", "human": "fail"}
+{"q": "How long do I have to pay?", "ref": "3 business days", "answer": "Within 3 business days of the auction ending.", "human": "pass"}
+{"q": "How long do I have to pay?", "ref": "3 business days", "answer": "You have 10 business days to pay.", "human": "fail"}
+{"q": "Can I withdraw a bid?", "ref": "No, bids are binding", "answer": "No. All bids are binding once placed. If you think there was a technical error, contact support right away.", "human": "pass"}
+{"q": "Can I withdraw a bid?", "ref": "No, bids are binding", "answer": "Yes, you can withdraw within 5 minutes.", "human": "fail"}
+{"q": "Is a gearbox covered at 180,000 km?", "ref": "No, only below 150,000 km", "answer": "Unfortunately not: gearbox claims are only accepted for vehicles under 150,000 km.", "human": "pass"}
+{"q": "Is a gearbox covered at 180,000 km?", "ref": "No, only below 150,000 km", "answer": "Gearbox, engine and differential are covered for mechanical claims.", "human": "fail"}
+{"q": "Which courts handle disputes?", "ref": "Brussels courts, Belgian law", "answer": "Brussels.", "human": "pass"}
+{"q": "What does storage cost after 7 days?", "ref": "EUR 15 per day", "answer": "It's EUR 15 per day after the 7 free days, so collecting promptly saves money. I can also book transport for you.", "human": "pass"}
+{"q": "Can consumers buy?", "ref": "No, professional traders only", "answer": "I don't know based on the available documents.", "human": "fail"}
